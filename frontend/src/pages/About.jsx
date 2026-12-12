@@ -81,7 +81,7 @@ export default function About() {
                             <div className="mb-10 md:mb-14">
                                 <span className="kicker">Our Core Values</span>
                                 <h2 className="display-heading text-3xl sm:text-4xl">
-                                    What we're built to protect
+                                    What we are built to protect
                                 </h2>
                             </div>
                             <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
