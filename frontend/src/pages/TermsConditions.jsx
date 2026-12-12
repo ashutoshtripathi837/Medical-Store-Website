@@ -61,7 +61,7 @@ export default function TermsConditions() {
                         <section className="space-y-4">
                             <h2 className="font-serif text-2xl font-semibold text-text">5. Returns and Cancellations</h2>
                             <p className="text-base leading-relaxed text-text-muted">
-                                Please refer to our Cancellation Policy for detailed information regarding order cancellations. Due to health and safety regulations, we do not accept returns on temperature-controlled medicines or opened products.
+                                Please refer to our Cancellation Policy for detailed information regarding order cancellations. Due to health and safety regulations, we do not accept returns on temperature-controlled medicines or opened product.
                             </p>
                         </section>
                     </motion.div>
